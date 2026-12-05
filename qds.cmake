@@ -10,7 +10,6 @@ qt6_add_resources(${CMAKE_PROJECT_NAME} MainResource
     PREFIX "/qt/qml"
     VERSION 1.0
     FILES 
-        "compile_commands.json"
         ".agents/memory/DEPLOYMENT_SIMULATOR_RULES.json"
         ".vscode/c_cpp_properties.json"
         ".vscode/settings.json"
