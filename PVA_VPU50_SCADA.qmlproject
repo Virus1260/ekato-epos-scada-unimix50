@@ -58,6 +58,11 @@ Project {
     }
 
     Files {
+        filter: "*.svg"
+        directory: "App"
+    }
+
+    Files {
         filter: "*.conf"
         files: ["qtquickcontrols2.conf"]
     }
@@ -85,7 +90,6 @@ Project {
 
     Files {
         filter: "*.json"
-        directory: "scada"
     }
 
     Files {

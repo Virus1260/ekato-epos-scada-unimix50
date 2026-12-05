@@ -12,6 +12,8 @@ list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}" "${CMAKE_CURRENT_SOU
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_INCLUDE_CURRENT_DIR ON)
 set(QT_QML_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/qml)
+# Prevent Qt Design Studio ProjectStorage from indexing CMake-deployed Qt 6.12 QML/qmldir trees
+file(WRITE "${CMAKE_BINARY_DIR}/ignore-in-qds" "#### QDS 4.8.3\nThis folder is ignored in Qt Design Studio.\n")
 set(QML_IMPORT_PATH ${QT_QML_OUTPUT_DIRECTORY}
     CACHE STRING "Import paths for Qt Creator's code model"
     FORCE
