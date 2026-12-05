@@ -171,6 +171,7 @@ qt6_add_qml_module(PVA_VPU50_SCADAContent
         "assets/not_used/backspace.svg"
         "assets/not_used/ekato_logo.svg"
         "assets/not_used/pid_schema.svg"
+        "assets/not_used/pid_schema_tags.json"
         "assets/not_used/start_green.svg"
         "assets/not_used/thumbnail.png"
 )

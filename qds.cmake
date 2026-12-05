@@ -6,6 +6,17 @@ add_subdirectory(PVA_VPU50_SCADAContent)
 add_subdirectory(App)
 add_subdirectory(Dependencies)
 
+qt6_add_resources(${CMAKE_PROJECT_NAME} MainResource
+    PREFIX "/qt/qml"
+    VERSION 1.0
+    FILES 
+        "compile_commands.json"
+        ".agents/memory/DEPLOYMENT_SIMULATOR_RULES.json"
+        ".vscode/c_cpp_properties.json"
+        ".vscode/settings.json"
+        "App/icon.svg"
+)
+
 target_link_libraries(${CMAKE_PROJECT_NAME} PRIVATE
     PVA_VPU50_SCADAplugin
     PVA_VPU50_SCADAContentplugin
